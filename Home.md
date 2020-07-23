@@ -41,6 +41,7 @@ DATA FLOW
 DATA SCHEMA
 
 
+![Dataschema](https://user-images.githubusercontent.com/50442839/88276073-bb92fd80-ccde-11ea-942b-f081282a0b24.png)
 
 
 
