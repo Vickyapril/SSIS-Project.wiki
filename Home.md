@@ -19,8 +19,7 @@ Microsoft Access Database Engine 2010 Redistributable
 Note: Running the solution in release mode has not been tested and may require to have 32-bit version of SSIS Runtime installed 
 
 
-![](https://drive.google.com/file/d/1QLesy6LgH-KFxTAknFyDg4hsEBAm6YLo/view?usp=sharing)
-
+![](images/Dataflow.png)
 
 
 
