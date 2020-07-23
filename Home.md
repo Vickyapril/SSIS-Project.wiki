@@ -2,6 +2,7 @@ We use SSIS a tool vastly used in Business Intelligence projects to create data 
 Create a datawarehouse (DWH) using two spreadsheets: 
 
 1.Crimes_Delits_France_depuis_1996
+
 2.Mapping départements
 
  Design Overview
