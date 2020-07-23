@@ -5,9 +5,9 @@ Create a datawarehouse (DWH) using two spreadsheets:
 
 2.Mapping départements
 
- Design Overview
+ 
 
-5.1 Design Approach 
+ Design Approach 
 
  A single SSIS Solution: BI_IS_Project 
 
