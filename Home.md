@@ -7,11 +7,19 @@ Create a datawarehouse (DWH) using two spreadsheets:
 
  Design Overview
 
-5.1 Design Approach  A single SSIS Solution: BI_IS_Project  A single Database: BI_CrimesInFrance  A DataSource repository in the root of C: drive for the Excel and CSV files  An initial SSIS package to initialize environment and database, plus utility packages to run all packages according to their dependencies  All imported record have a RecordCreatedDate field to track initial import date.
+5.1 Design Approach 
+ A single SSIS Solution: BI_IS_Project 
+ A single Database: BI_CrimesInFrance 
+ A DataSource repository in the root of C: drive for the Excel and CSV files 
+ An initial SSIS package to initialize environment and database, plus utility packages to run all packages according to their dependencies 
+ All imported record have a RecordCreatedDate field to track initial import date.
 
-5.2 Limitations / Potential improvements  No historical retention in DWH: data is fully reloaded for both facts and dimension in DWH by default for sake of simplicity.  Limited Technical/Functional validation rejects.
+5.2 Limitations / Potential improvements 
+ No historical retention in DWH: data is fully reloaded for both facts and dimension in DWH by default for sake of simplicity. 
+ Limited Technical/Functional validation rejects.
 
-5.3 Requirements  In order to import Excel data and depending on what is installed in your environment, you may need to install either the 32-bit or 64-bit version of Microsoft Access Database Engine 2010 or 2016 (DatabaseEngine.exe or AccessDatabaseEngine_X64.exe)
+5.3 Requirements 
+ In order to import Excel data and depending on what is installed in your environment, you may need to install either the 32-bit or 64-bit version of Microsoft Access Database Engine 2010 or 2016 (DatabaseEngine.exe or AccessDatabaseEngine_X64.exe)
 
 Microsoft Access Database Engine 2016 Redistributable 
 Microsoft Access Database Engine 2010 Redistributable  
